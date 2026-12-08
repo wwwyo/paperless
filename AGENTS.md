@@ -24,8 +24,7 @@ paperless/
 ├── routes/      Void の file-based routing
 ├── tests/       e2e テスト
 └── docs/
-    ├── prd/     機能ごとの要件・設計書（構造は prd/README.md）
-    └── adr/     戻すのが難しい判断（構造は adr/README.md）
+    └── prd/     機能ごとの要件・設計書（構造は prd/README.md）
 ```
 
 `docs/` は共有文書として Git で管理する。各 dir 内の構造は README.md に書き、ここには重複させない。
